@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beast Games 3 fan casting</title>
+<meta name="claude:search" content="An unofficial fan-made contestant sign-up app for a reality competition show's third season. Visitors fill in a three-step application, pick their strengths, and receive a numbered player card, with a wall of sign-ups kept in their own browser. Black page with hot pink and sky blue extended display type, and columns of emblems drifting slowly up and down behind everything.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Jost:wght@300;400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f6f6f8;--card:rgba(255,255,255,.88);--ink:#111;--mute:#55555f;--line:#d2d2d8;--pink:#d4527f;--blue:#2a93c9;--disp:"Archivo","Arial Black",sans-serif}
+*{box-sizing:border-box;min-width:0}
+.dark{color-scheme:dark;--card:#0e0e10;--ink:#fff;--mute:#a9a9b3;--line:#2a2a30;--blue:#56b8e3;color:var(--ink)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Jost",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue)}h1,h2,h3{font-family:var(--disp);font-stretch:125%;font-weight:900;line-height:1.02;margin:0;text-transform:uppercase}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px;position:relative}
+button,input,select,textarea{font:inherit;font-size:16px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.cols{position:fixed;inset:0;display:flex;justify-content:center;gap:0;overflow:hidden;z-index:0;pointer-events:none;opacity:.6}
+.cols div{flex:0 0 200px;height:100%;background-repeat:repeat-y;background-size:200px 230px;animation:up 30s linear infinite}
+.cols div.dn{animation-name:dn}
+@keyframes up{from{background-position:50% 0}to{background-position:50% -460px}}
+@keyframes dn{from{background-position:50% -460px}to{background-position:50% 0}}
+main,header,footer,.note{position:relative;z-index:1}
+</style>
+<div class="cols" id="cols" aria-hidden="true"></div>
+
+<style>
+.note{background:rgba(255,255,255,.92);color:var(--mute);font-size:14px;text-align:center;padding:8px 16px;border-bottom:1px solid var(--line)}
+header{background:rgba(255,255,255,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;gap:22px;min-height:90px;flex-wrap:wrap;padding-block:8px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);margin-right:auto}
+.brand b{font:900 24px/1 var(--disp);font-stretch:125%;display:block}
+.brand small{display:block;font:500 11px/1 "Jost";letter-spacing:5px;color:var(--blue);margin-top:6px}
+nav{display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--ink);font-weight:500}
+nav a:hover{color:var(--pink)}
+.badge{font-weight:600;color:#fff;background:#000;border-radius:6px;padding:6px 12px;text-decoration:none;font-size:15px}
+@media(max-width:760px){nav{order:3;width:100%;gap:18px;overflow-x:auto;flex-wrap:nowrap}nav a{flex:none;font-size:15px}}
+</style>
+<div class="note">Unofficial fan concept — not affiliated with MrBeast, Beast Industries or Prime Video. Nothing you type leaves this page. Real casting: <a href="https://beastgames.com/compete">beastgames.com/compete</a></div>
+<header><div class="wrap">
+  <a class="brand" href="#top" aria-label="Home">
+    <svg width="62" height="68" viewBox="0 0 44 48" aria-hidden="true"><path d="M22 2 41 13v22L22 46 3 35V13z" fill="#d4527f"/><path d="M22 9 35 16.5v15L22 39 9 31.5v-15z" fill="none" stroke="#fff" stroke-width="3"/><text x="22" y="29" text-anchor="middle" font-family="Arial Black,sans-serif" font-weight="900" font-size="12" fill="#fff">B3</text></svg>
+    <span><b>BEAST GAMES 3</b><small>FAN CASTING</small></span>
+  </a>
+  <nav aria-label="Main"><a href="#how">How it works</a><a href="#apply">Apply</a><a href="#rules">Rules</a><a href="#wall">Contestant wall</a></nav>
+  <a class="badge" href="#apply" id="seatCount">1,000 seats</a>
+</div></header>
+
+<main>
+<style>
+.hero{text-align:center;padding:clamp(80px,13vw,170px) 0 clamp(70px,10vw,130px);background:radial-gradient(ellipse at center,rgba(246,246,248,.75) 25%,rgba(246,246,248,.2) 75%)}
+.hero h1{font-size:clamp(34px,8vw,108px)}
+.hero h1 span{display:block;color:var(--pink)}
+.hero h1 em{display:block;font-style:normal;color:var(--blue)}
+.hero p{max-width:820px;margin:30px auto 0;font-size:clamp(17px,2vw,23px)}
+.ctas{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:40px}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-width:min(280px,100%);min-height:58px;padding:0 30px;border-radius:999px;font:900 17px var(--disp);font-stretch:125%;text-decoration:none;border:3px solid var(--pink);transition:transform .15s}
+.pill:hover{transform:translateY(-2px)}
+.pill.fill{background:#000;color:#fff;border-color:#000}
+.pill.line{background:#000;color:#56b8e3;border-color:#000}
+</style>
+<section class="hero" id="top"><div class="wrap">
+  <h1><span>COMPETE.</span><span>SURVIVE.</span><em>WIN IT ALL.</em></h1>
+  <p>Think you could outlast a thousand players from every corner of the world? Fill in your fan application, pick your strengths and get your own numbered player card — a just-for-fun warm-up before the real thing.</p>
+  <div class="ctas"><a class="pill fill" href="#apply">GET STARTED</a><a class="pill line" href="#how">HOW IT WORKS</a></div>
+</div></section>
+
+<style>
+.band{background:rgba(255,255,255,.85);color:var(--ink);border-block:1px solid var(--line)}.band b{color:var(--blue)}.band div:nth-child(odd) b{color:var(--pink)}
+.band .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding-block:26px}
+.band b{display:block;font:900 clamp(22px,3.6vw,40px)/1.05 var(--disp);font-stretch:125%}
+.band span{font-size:15px;font-weight:500}
+@media(max-width:640px){.band .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" aria-label="Season at a glance"><div class="wrap">
+  <div><b>1,000</b><span>players start</span></div>
+  <div><b>1</b><span>walks away the winner</span></div>
+  <div><b>$5M</b><span>reported grand prize</span></div>
+  <div><b>GLOBAL</b><span>season 3 casting went worldwide</span></div>
+</div></section>
+
+<style>
+.sec{padding:72px 0;background:rgba(246,246,248,.55)}
+.sec h2{font-size:clamp(28px,4.6vw,52px);color:var(--blue)}
+.sec h2 span{color:var(--pink)}
+.lead{color:var(--mute);max-width:640px;margin:14px 0 30px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.step{background:var(--card);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:18px;padding:26px}
+.step b{display:block;font:900 54px/1 var(--disp);font-stretch:125%;color:var(--pink);margin-bottom:12px}
+.step h3{font-size:19px;margin-bottom:8px}.step p{margin:0;color:var(--mute)}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="how"><div class="wrap">
+  <h2>How it <span>works</span></h2>
+  <p class="lead">Three quick steps. Your answers stay in this browser only — think of it as practising your pitch before you apply for real.</p>
+  <div class="steps">
+    <div class="step"><b>1</b><h3>Who you are</h3><p>Name, age, country and the city you'd be representing.</p></div>
+    <div class="step"><b>2</b><h3>Your game</h3><p>Pick your strengths, your play style and what you'd do with the prize.</p></div>
+    <div class="step"><b>3</b><h3>The pledge</h3><p>Confirm you're 18+ and get a numbered player card to screenshot and share.</p></div>
+  </div>
+</div></section>
+
+<style>
+.apply{padding:72px 0;background:rgba(246,246,248,.55)}
+.apply .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:start}
+@media(max-width:900px){.apply .grid{grid-template-columns:minmax(0,1fr)}}
+.form{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3vw,34px)}
+.bar{display:flex;gap:8px;margin-bottom:22px}
+.bar span{flex:1;height:8px;border-radius:4px;background:var(--line)}
+.bar span.on{background:var(--pink)}
+.form h3{font-size:24px;color:var(--pink);margin-bottom:6px}.form .sub{color:var(--mute);margin:0 0 18px;font-size:15px}
+label.f{display:block;font-weight:600;font-size:15px;margin:14px 0 6px}
+.form input[type=text],.form input[type=number],.form select,.form textarea{width:100%;min-height:50px;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:#111;font-weight:400}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--blue);outline:none}
+.form textarea{min-height:110px;resize:vertical}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:#000;color:#fff;font-weight:500;font-size:15px}
+.chips input:checked+span{background:var(--pink);border-color:var(--pink);color:#fff;font-weight:600}
+.chips input:focus-visible+span{outline:3px solid var(--pink);outline-offset:2px}
+.check{display:flex;gap:12px;align-items:flex-start;margin:14px 0;font-size:16px}
+.check input{width:22px;height:22px;margin-top:2px;accent-color:var(--pink);flex:none}
+.err{color:var(--pink);font-size:15px;font-weight:600;min-height:22px;margin-top:10px}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:18px}
+.btn{min-height:50px;padding:0 26px;border-radius:999px;border:2px solid var(--pink);font:900 14px var(--disp);font-stretch:125%;cursor:pointer;background:#000;color:#fff;text-transform:uppercase;border-color:#000}
+.btn.ghost{background:#000;color:#56b8e3;border-color:#000}
+.btn[hidden]{display:none}
+.counter{font-size:13px;color:var(--mute);text-align:right}
+.side h2{font-size:clamp(26px,3.6vw,40px);color:var(--blue);margin-bottom:14px}.side p{color:var(--mute)}
+.pcard{margin-top:24px;border-radius:22px;padding:26px;background:#fff;border:3px solid var(--pink);position:relative;overflow:hidden;box-shadow:0 0 40px rgba(212,82,127,.35)}
+.pcard .top{display:flex;justify-content:space-between;gap:10px;font:600 12px "Jost";letter-spacing:4px;color:var(--blue)}
+.pcard .num{font:900 clamp(66px,11vw,116px)/1 var(--disp);font-stretch:125%;color:var(--pink);margin:16px 0 8px}
+.pcard .nm{font:900 22px var(--disp);font-stretch:125%;text-transform:uppercase}
+.pcard .meta{color:var(--mute);font-size:16px}
+.pcard .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pcard .tags span{background:var(--blue);color:#fff;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
+.pcard q{display:block;margin-top:14px;font-style:italic;color:#333;font-size:16px}
+.pcard.ghost .num{color:#dedee4}
+.after{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.after a.btn{display:inline-flex;align-items:center;text-decoration:none;background:#000;border-color:#000;color:#fff}
+</style>
+<section class="apply" id="apply"><div class="wrap grid">
+  <form class="form" id="form" novalidate>
+    <div class="bar" aria-hidden="true"><span id="b1"></span><span id="b2"></span><span id="b3"></span></div>
+    <fieldset id="s1" style="border:0;padding:0;margin:0">
+      <h3>Who are you?</h3><p class="sub">Step 1 of 3</p>
+      <div class="row">
+        <div><label class="f" for="fname">First name</label><input type="text" id="fname" maxlength="30" autocomplete="given-name"></div>
+        <div><label class="f" for="lname">Last name</label><input type="text" id="lname" maxlength="30" autocomplete="family-name"></div>
+      </div>
+      <div class="row">
+        <div><label class="f" for="age">Age</label><input type="number" id="age" min="1" max="120" inputmode="numeric"></div>
+        <div><label class="f" for="country">Country you'd represent</label><select id="country"></select></div>
+      </div>
+      <label class="f" for="city">Home city</label><input type="text" id="city" maxlength="40" autocomplete="address-level2">
+    </fieldset>
+    <fieldset id="s2" style="border:0;padding:0;margin:0" hidden>
+      <h3>What's your game?</h3><p class="sub">Step 2 of 3 — pick up to three strengths</p>
+      <div class="chips" id="skills"></div>
+      <label class="f">Play style</label>
+      <div class="chips" id="styles"></div>
+      <label class="f" for="why">What would you do with the prize?</label>
+      <textarea id="why" maxlength="280" placeholder="Pay off my parents' house, then..."></textarea>
+      <div class="counter"><span id="whyN">0</span>/280</div>
+    </fieldset>
+    <fieldset id="s3" style="border:0;padding:0;margin:0" hidden>
+      <h3>Take the pledge</h3><p class="sub">Step 3 of 3</p>
+      <label class="check"><input type="checkbox" id="p18"><span>I'm 18 or older.</span></label>
+      <label class="check"><input type="checkbox" id="pfan"><span>I understand this is a fan-made page and doesn't enter me into the real show.</span></label>
+      <label class="check"><input type="checkbox" id="pgame"><span>I promise to play hard, play fair, and never give up before the final round.</span></label>
+    </fieldset>
+    <div class="err" id="err" role="alert"></div>
+    <div class="nav"><button type="button" class="btn ghost" id="back" hidden>Back</button><button type="submit" class="btn" id="next">Next</button></div>
+  </form>
+  <div class="side">
+    <h2>Your player card</h2>
+    <p id="sideTxt">Fill in the form and your card builds itself here as you go.</p>
+    <div class="pcard ghost" id="pcard"></div>
+    <div class="after" id="after" hidden>
+      <button type="button" class="btn" id="copy">Copy my card</button>
+      <button type="button" class="btn ghost" id="again">New application</button>
+      <a class="btn" href="https://beastgames.com/compete">Apply for real</a>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.rules ul{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.rules li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;border-left:6px solid var(--pink)}
+.rules li b{display:block;font-weight:600;font-size:18px}
+.rules li span{color:var(--mute)}
+.src{font-size:13px;color:var(--mute);margin-top:16px}
+@media(max-width:700px){.rules ul{grid-template-columns:minmax(0,1fr)}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:26px}
+.tile{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--card);color:var(--ink);display:flex;gap:14px;align-items:center}
+.tile b{font:900 24px var(--disp);font-stretch:125%;color:var(--blue);min-width:74px}
+.tile div{font-weight:600}.tile small{display:block;color:var(--mute);font-weight:400;font-size:14px}
+.tile.me{border:2px solid var(--pink)}.tile.me b{color:var(--pink)}
+footer{background:rgba(255,255,255,.92);color:var(--ink);border-top:1px solid var(--line);padding:26px 0;font-size:15px;font-weight:500}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--pink)}
+</style>
+<section class="sec rules" id="rules"><div class="wrap">
+  <h2>Before you <span>apply for real</span></h2>
+  <ul>
+    <li><b>18 or older</b><span>The official application requires adult applicants.</span></li>
+    <li><b>Valid passport</b><span>Season 3 was cast worldwide, with travel across several countries.</span></li>
+    <li><b>Rep your country</b><span>The real call asked players to show their national pride on camera.</span></li>
+    <li><b>No insiders</b><span>People working on the show or the MrBeast channel can't compete.</span></li>
+  </ul>
+  <p class="src">Summarised from press reports on the Season 3 casting call; check beastgames.com for current dates and full eligibility rules.</p>
+</div></section>
+
+<section class="sec" id="wall"><div class="wrap">
+  <h2>Contestant <span>wall</span></h2>
+  <p class="lead">Everyone who's signed up from this browser.</p>
+  <div class="tiles" id="tiles"></div>
+  <p class="src">Players without a pink border are sample entries.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Beast Games 3 fan casting — a just-for-fun concept, not an official application.</span><a href="https://beastgames.com/compete">Official casting: beastgames.com/compete</a></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const tile=c=>'url("data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="200" height="230" viewBox="0 0 200 230"><g transform="translate(24.5 28.5) scale(2.7)"><path d="M28 0 56 16v32L28 64 0 48V16z" fill="${c}"/><path d="M28 9 48 20.5v23L28 55 8 43.5v-23z" fill="none" stroke="#fff" stroke-width="3.5"/><text x="28" y="38" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="15" fill="#fff">B3</text></g></svg>`)+'")';
+const P=tile('#d4527f'),B=tile('#56b8e3');
+$('cols').innerHTML=Array.from({length:16},(_,i)=>`<div class="${i%2?'dn':''}" style='background-image:${i%2?B:P}'></div>`).join('');
+
+const countries=['Argentina','Australia','Brazil','Canada','Egypt','France','Germany','India','Indonesia','Italy','Japan','Jordan','Kenya','Kuwait','Mexico','Morocco','Netherlands','New Zealand','Nigeria','Pakistan','Philippines','Poland','Qatar','Saudi Arabia','South Africa','South Korea','Spain','Sweden','Turkey','United Arab Emirates','United Kingdom','United States','Other'];
+const skills=['Strength','Strategy','Endurance','Puzzles','Speed','Social game','Balance','Nerves of steel','Luck'];
+const styles=['Lone wolf','Alliance builder','Under the radar','Chaos agent'];
+const samples=[{n:7,name:'Lena K.',country:'Germany',sk:'Endurance'},{n:212,name:'Omar A.',country:'Egypt',sk:'Puzzles'},{n:458,name:'Priya S.',country:'India',sk:'Strategy'},{n:803,name:'Diego R.',country:'Mexico',sk:'Speed'}];
+$('country').innerHTML='<option value="">Choose…</option>'+countries.map(c=>`<option>${c}</option>`).join('');
+$('skills').innerHTML=skills.map((s,i)=>`<label><input type="checkbox" id="sk${i}" value="${s}"><span>${s}</span></label>`).join('');
+$('styles').innerHTML=styles.map((s,i)=>`<label><input type="radio" name="style" id="st${i}" value="${s}"><span>${s}</span></label>`).join('');
+
+let step=1,done=null,mine=[];
+try{mine=JSON.parse(localStorage.getItem('bg3fan')||'[]')}catch(e){mine=[]}
+
+const val=()=>({fname:$('fname').value.trim(),lname:$('lname').value.trim(),age:+$('age').value,country:$('country').value,city:$('city').value.trim(),
+  sk:skills.filter((s,i)=>$('sk'+i).checked),style:(styles.find((s,i)=>$('st'+i).checked)||''),why:$('why').value.trim()});
+const numFor=v=>{let h=0;for(const c of (v.fname+v.lname+v.country+v.city).toLowerCase())h=(h*31+c.charCodeAt(0))%997;return h+2};
+
+function card(v,num){
+  const name=[v.fname,v.lname&&v.lname[0]+'.'].filter(Boolean).join(' ')||'Your name';
+  const where=[v.city,v.country].filter(Boolean).join(', ')||'Your city, your country';
+  $('pcard').innerHTML=`<div class="top"><span>FAN CARD · S3</span><span>${v.style?esc(v.style).toUpperCase():'PLAYER'}</span></div>
+  <div class="num">${num?String(num).padStart(3,'0'):'???'}</div>
+  <div class="nm">${esc(name)}</div><div class="meta">${esc(where)}${v.age?' · '+v.age:''}</div>
+  ${v.sk.length?`<div class="tags">${v.sk.map(s=>`<span>${esc(s)}</span>`).join('')}</div>`:''}
+  ${v.why?`<q>${esc(v.why)}</q>`:''}`;
+  $('pcard').classList.toggle('ghost',!num);
+}
+function show(){
+  for(const i of[1,2,3]){$('s'+i).hidden=i!==step;$('b'+i).className=i<=step?'on':''}
+  $('back').hidden=step===1;$('next').textContent=step===3?'Submit':'Next';$('err').textContent='';
+}
+function check(){
+  const v=val();
+  if(step===1){
+    if(!v.fname)return'Add your first name.';
+    if(!v.age)return'Add your age.';
+    if(v.age<18)return'Sorry — contestants have to be 18 or older.';
+    if(!v.country)return'Pick the country you\u2019d represent.';
+  }
+  if(step===2){if(!v.sk.length)return'Pick at least one strength.';if(!v.style)return'Choose a play style.'}
+  if(step===3&&(!$('p18').checked||!$('pfan').checked||!$('pgame').checked))return'Tick all three to take the pledge.';
+  return'';
+}
+function wall(){
+  const all=[...mine.map(m=>({...m,me:1})),...samples].sort((a,b)=>a.n-b.n);
+  $('tiles').innerHTML=all.map(p=>`<div class="tile${p.me?' me':''}"><b>${String(p.n).padStart(3,'0')}</b><div>${esc(p.name)}<small>${esc(p.country)} · ${esc(p.sk)}</small></div></div>`).join('');
+  $('seatCount').textContent=(1000-all.length).toLocaleString()+' seats left';
+}
+function finish(v){
+  const num=numFor(v);done={...v,num};card(v,num);
+  $('form').hidden=true;$('after').hidden=false;
+  $('sideTxt').textContent=`Welcome to the games, ${v.fname}. You're player ${String(num).padStart(3,'0')}. Screenshot your card or copy it below.`;
+}
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const m=check();if(m){$('err').textContent=m;return}
+  if(step<3){step++;show();save();return}
+  const v=val();finish(v);
+  mine=mine.filter(x=>x.n!==done.num);
+  mine.push({n:done.num,name:v.fname+(v.lname?' '+v.lname[0]+'.':''),country:v.country,sk:v.sk[0]});
+  try{localStorage.setItem('bg3fan',JSON.stringify(mine))}catch(err){}
+  wall();save();
+});
+$('back').addEventListener('click',()=>{step--;show();save()});
+$('skills').addEventListener('change',e=>{if(skills.filter((s,i)=>$('sk'+i).checked).length>3){e.target.checked=false;$('err').textContent='Three strengths max — pick your best.'}});
+$('form').addEventListener('input',()=>{$('whyN').textContent=$('why').value.length;card(val(),0);save()});
+$('form').addEventListener('change',()=>{card(val(),0);save()});
+$('copy').addEventListener('click',async()=>{
+  const v=done;if(!v)return;
+  const t=`BEAST GAMES 3 · FAN CARD\nPlayer ${String(v.num).padStart(3,'0')} — ${v.fname} ${v.lname}\n${[v.city,v.country].filter(Boolean).join(', ')}\nStrengths: ${v.sk.join(', ')}\nStyle: ${v.style}${v.why?'\n"'+v.why+'"':''}`;
+  try{await navigator.clipboard.writeText(t);$('copy').textContent='Copied!'}catch(err){$('copy').textContent='Copy blocked'}
+  setTimeout(()=>$('copy').textContent='Copy my card',1800);
+});
+$('again').addEventListener('click',()=>{
+  $('form').reset();step=1;done=null;$('form').hidden=false;$('after').hidden=true;
+  $('sideTxt').textContent='Fill in the form and your card builds itself here as you go.';$('whyN').textContent=0;
+  card(val(),0);show();save();$('apply').scrollIntoView();
+});
+const ids=()=>[...$('form').querySelectorAll('input,select,textarea')].filter(e=>e.id);
+function save(){window.claude?.hot?.snapshot?.(()=>({step,done,f:ids().map(e=>[e.id,/checkbox|radio/.test(e.type)?e.checked:e.value])}))}
+function start(d){
+  (d?.f||[]).forEach(([id,x])=>{const e=$(id);if(!e)return;if(typeof x==='boolean')e.checked=x;else e.value=x});
+  step=d?.step||1;show();$('whyN').textContent=$('why').value.length;card(val(),0);
+  if(d?.done)finish(d.done);
+  wall();
+}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
